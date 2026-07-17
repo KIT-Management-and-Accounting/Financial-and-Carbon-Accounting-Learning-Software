@@ -1,0 +1,12 @@
+.DS_Store
+config.local.php
+vendor/
+*.log
+*.tmp
+*.sql
+!schema.sql
+
+# Local development helpers (auth bypass on localhost) — never commit
+dev_login.php
+local_dev_auth.php
+local_dev_auth.disabled.php
